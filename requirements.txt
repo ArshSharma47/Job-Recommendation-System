@@ -1,0 +1,11 @@
+# Used for reading and handling the job dataset
+pandas
+
+# Used for TF-IDF and cosine similarity
+scikit-learn
+
+# Used for reading PDF resumes
+PyPDF2
+
+# Used for reading DOCX resumes
+python-docx
